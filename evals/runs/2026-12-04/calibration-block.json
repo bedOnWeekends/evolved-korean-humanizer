@@ -1,0 +1,56 @@
+{
+  "id": "L02-20261204",
+  "split": "calibration",
+  "seed": 20261204,
+  "registered_at": "2026-12-04T12:48:00.086779+09:00",
+  "order": [
+    [
+      "L02",
+      "baseline",
+      2
+    ],
+    [
+      "L02",
+      "baseline",
+      3
+    ],
+    [
+      "L02",
+      "personal",
+      1
+    ],
+    [
+      "L02",
+      "baseline",
+      1
+    ],
+    [
+      "L02",
+      "personal",
+      2
+    ],
+    [
+      "L02",
+      "personal",
+      3
+    ]
+  ],
+  "mode": "conservative",
+  "prompt": "관측 일지의 겹치는 표현을 줄여 주세요. 사실과 의미를 보존하고 최종문만 반환해 주세요.\n\n덮개는 닫힌 상태로 유지되고 있다. 회전판은 아직 속도가 줄어들고 있는 중이다. 기록을 끝낸 것은 조도계뿐이다.",
+  "prompt_sha256": "39034106e03b57df0a297d91bed84cd3c6cc8b53943899e4b05c7fdd426d9112",
+  "model_family": "Codex GPT-6, inherited session model",
+  "snapshot": null,
+  "reason": "Immutable snapshot, sampler controls and usage are not exposed for hosted subagents.",
+  "delivery": "Fresh history-free model session per slot. Shared system configuration. Identical input in a per-slot directory. Only personal receives manual access to the installed Markdown instructions. No retrieval or external calls. Whitespace-preserving raw text sink; manual explicit invocation, no native discovery claim.",
+  "measurement": "Host orchestration timestamps include file reads and are unsuitable for comparable inference latency.",
+  "arm_files": {
+    "SKILL.md": "afb95adfcc2f39d559aa7391ca36834e08c83110f742a7890e665ebf9b592bad",
+    "references/common-patterns.md": "98bd5e6f09b59596e70ad3ab9ffaa60a16ab68c8c1b7bc3a0b393722b8a0c00f",
+    "references/english-patterns.md": "734fd630be2a2cc4d657c26d27d22b05453f234405f9241a948a16339b99af51",
+    "references/genre-profiles.md": "7e1cad1169fa913c255fac9b26b97139484041597dedf2c37b5ce3ffec346256",
+    "references/korean-patterns.md": "d7d07a8371e6e342e8368de0b77667b752af9af437715c228700c15ea2cd87f9",
+    "references/structural-patterns.md": "959ce87f0568fe79529ea6d5b506592abb648b79fcc493cb190ae6016938edee",
+    "references/style-profile.md": "a075dcaebe0e9aca0732c69f3268e63d1aa86e9e29e60c5493bca21f87c84d57",
+    "references/validation.md": "eb5a1488b6a584466a290d5d8e00a65ad5412a727dc3f24377c4deb39800737b"
+  }
+}

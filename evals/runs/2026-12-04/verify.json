@@ -1,0 +1,20 @@
+{
+  "status": "INCOMPLETE",
+  "outputs": 6,
+  "rating_records": 0,
+  "errors": [],
+  "missing": [
+    "formal manifest not frozen after calibration",
+    "no_change controls without source/rights/two approvals: A01, A08, B01, B08, B11, C01, C08, E01, E08, L01, L08, R01, R08, T01, T08, T11",
+    "missing outputs 1148/1154; by arm {'baseline': 249, 'deep': 15, 'humanizer': 63, 'korean': 78, 'personal': 743}",
+    "L02/baseline/1: two independent score ballots required",
+    "L02/baseline/1: two independent pair ballots required",
+    "L02/baseline/2: two independent score ballots required",
+    "L02/baseline/2: two independent pair ballots required",
+    "L02/baseline/3: two independent score ballots required",
+    "L02/baseline/3: two independent pair ballots required",
+    "L02/personal/1: two independent score ballots required",
+    "L02/personal/2: two independent score ballots required",
+    "L02/personal/3: two independent score ballots required"
+  ]
+}
