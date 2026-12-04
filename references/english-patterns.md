@@ -1,0 +1,14 @@
+# English prose
+
+Read the sentence in its own register. In mixed text, apply these tests to English prose spans. Product names, quotations, identifiers and code retain their exact characters.
+
+| Card | When and how to edit | When to keep the original |
+| --- | --- | --- |
+| H08 · Dashes | If nested asides obscure which subject takes the verb, reunite them. “The west door—the one by the lift—stuck—again.” → “The west door (the one by the lift) stuck again.” Use this reading only if the stops carry no intended emphasis. | “I did ask—twice.” The interruption carries the speaker's frustration. Preserve spans such as “6–9 mm,” signs, dialogue and fixed punctuation. |
+| H10 · Compounds | When the author's house style joins a compound before a noun, clarify its grouping. “a four day trial” → “a four-day trial.” Preserve the numeral's original spelling. | “The trial lasted four days.” Check fixed forms too. “The room is off-limits” keeps its lexical hyphen. |
+| H11 · Agency | Bring a named actor forward when buried agency impedes reading. “The key was returned by Mara.” → “Mara returned the key.” Check that the focus permits the change. | “The seal had been broken before delivery.” The tense and unknown actor both matter. |
+| H12 · Vocabulary | If the word adds difficulty for this reader and the same action has a plain equivalent, use it. “We utilized a ruler to check the width.” → “We used a ruler to check the width.” | “We used a robust estimator.” Robustness names a technical property. Do not diversify repeated terminology. |
+| H15 · Participles | If a trailing phrase restates a result, keep the observation once. “The needle fell, showing a drop in the needle's reading.” → “The needle fell.” | “The needle fell, triggering the alarm.” The causal claim is part of the source. Without a stated link, leave simultaneous events simultaneous. |
+| H18 · Roles | Replace an empty support verb when the noun already conveys the same relation. “The parcel has a weight of six pounds.” → “The parcel weighs six pounds.” | “The kitchen serves as a clinic on Tuesdays.” The role is temporary. |
+| H21 · Quotation marks | If the house style expressly requests double marks, change only the author's marks around a coined label. For example, `the label ‘slow lane’` → `the label “slow lane”`. | In the recorded reply `She wrote, "wait."` or in the literal string `"wait."`, preserve the supplied text exactly. |
+| N12 · Research attribution | Unpack a noun phrase without shifting the burden of evidence. “Our observations lend support to the possibility of delayed onset.” → “Our observations support the possibility of delayed onset.” | “Lee hypothesizes that onset may be delayed.” Keep the attribution, the hypothesis, the modal and its scope. “Demonstrates” would make a stronger claim. |

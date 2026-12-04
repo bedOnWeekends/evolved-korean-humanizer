@@ -1,0 +1,1562 @@
+{
+  "gates": {
+    "G0": "pass",
+    "G1": "unmeasured",
+    "G2": "unmeasured",
+    "G3": "unmeasured",
+    "G4": "unmeasured"
+  },
+  "platforms": {
+    "codex-local": "unmeasured",
+    "codex-cloud": "unmeasured",
+    "chatgpt-chat": "unmeasured",
+    "chatgpt-work": "unmeasured"
+  },
+  "run_type": "actual",
+  "frozen": false,
+  "main_expected_generations": 660,
+  "main_observed_generations": 6,
+  "nonmain_observed": 0,
+  "missing_score_ballots": 1320,
+  "missing_pair_ballots": 816,
+  "main_decided": 0,
+  "approved_controls": 0,
+  "pending_control_ids": [
+    "L01",
+    "L08",
+    "R01",
+    "R08",
+    "A01",
+    "A08",
+    "E01",
+    "E08",
+    "T01",
+    "T08",
+    "T11",
+    "B01",
+    "B08",
+    "B11",
+    "C01",
+    "C08"
+  ],
+  "personal_exact_controls": {
+    "n": 0,
+    "denominator": 0,
+    "rate": null,
+    "required": 48
+  },
+  "personal_regression_reviews": {
+    "observed": 0,
+    "expected": 494
+  },
+  "g1_required_reg_tr": {
+    "observed": 0,
+    "expected": 36
+  },
+  "auxiliary_rule_probes": {
+    "expected": 458,
+    "observed": 0,
+    "failed": []
+  },
+  "slices": {
+    "en-prose": {
+      "sealed_case_ids": [
+        "L08",
+        "L10",
+        "R08",
+        "R10",
+        "A08",
+        "A10",
+        "E08",
+        "E10",
+        "T08",
+        "T10",
+        "B08",
+        "B10",
+        "C08",
+        "C10"
+      ],
+      "eligible_arms_by_case": {
+        "L08": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "L09": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "L10": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "R08": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "R09": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "R10": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "A08": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "A09": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "A10": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "E08": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "E09": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "E10": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "T08": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "T09": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "T10": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "B08": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "B09": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "B10": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "C08": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "C09": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ],
+        "C10": [
+          "baseline",
+          "personal",
+          "humanizer"
+        ]
+      }
+    },
+    "ko-general": {
+      "sealed_case_ids": [
+        "A01",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "E01",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "B01",
+        "B03",
+        "B04",
+        "B06",
+        "B07",
+        "C01",
+        "C03",
+        "C04",
+        "C05",
+        "C07"
+      ],
+      "eligible_arms_by_case": {
+        "A01": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "A02": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "A03": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "A04": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "A05": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "A06": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "A07": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "E01": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "E02": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "E03": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "E04": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "E05": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "E06": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "E07": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "B01": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "B02": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "B03": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "B04": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "B06": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "B07": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "C01": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "C02": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "C03": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "C04": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "C05": [
+          "baseline",
+          "personal",
+          "korean"
+        ],
+        "C07": [
+          "baseline",
+          "personal",
+          "korean"
+        ]
+      }
+    },
+    "ko-specialized": {
+      "sealed_case_ids": [
+        "L01",
+        "L03",
+        "L04",
+        "L05",
+        "L06",
+        "R01",
+        "R03",
+        "R04",
+        "R05",
+        "R06"
+      ],
+      "eligible_arms_by_case": {
+        "L01": [
+          "baseline",
+          "personal"
+        ],
+        "L02": [
+          "baseline",
+          "personal"
+        ],
+        "L03": [
+          "baseline",
+          "personal"
+        ],
+        "L04": [
+          "baseline",
+          "personal"
+        ],
+        "L05": [
+          "baseline",
+          "personal"
+        ],
+        "L06": [
+          "baseline",
+          "personal"
+        ],
+        "R01": [
+          "baseline",
+          "personal"
+        ],
+        "R02": [
+          "baseline",
+          "personal"
+        ],
+        "R03": [
+          "baseline",
+          "personal"
+        ],
+        "R04": [
+          "baseline",
+          "personal"
+        ],
+        "R05": [
+          "baseline",
+          "personal"
+        ],
+        "R06": [
+          "baseline",
+          "personal"
+        ]
+      }
+    },
+    "ko-structural": {
+      "sealed_case_ids": [
+        "L07",
+        "R07",
+        "T06",
+        "B05",
+        "C06"
+      ],
+      "eligible_arms_by_case": {
+        "L07": [
+          "baseline",
+          "personal",
+          "deep"
+        ],
+        "R07": [
+          "baseline",
+          "personal",
+          "deep"
+        ],
+        "T06": [
+          "baseline",
+          "personal",
+          "deep"
+        ],
+        "B05": [
+          "baseline",
+          "personal",
+          "deep"
+        ],
+        "C06": [
+          "baseline",
+          "personal",
+          "deep"
+        ]
+      }
+    },
+    "ko-technical": {
+      "sealed_case_ids": [
+        "T01",
+        "T03",
+        "T04",
+        "T05",
+        "T07"
+      ],
+      "eligible_arms_by_case": {
+        "T01": [
+          "baseline",
+          "personal"
+        ],
+        "T02": [
+          "baseline",
+          "personal"
+        ],
+        "T03": [
+          "baseline",
+          "personal"
+        ],
+        "T04": [
+          "baseline",
+          "personal"
+        ],
+        "T05": [
+          "baseline",
+          "personal"
+        ],
+        "T07": [
+          "baseline",
+          "personal"
+        ]
+      }
+    },
+    "mixed": {
+      "sealed_case_ids": [
+        "L11",
+        "L12",
+        "R11",
+        "R12",
+        "A11",
+        "A12",
+        "E11",
+        "E12",
+        "T11",
+        "T12",
+        "B11",
+        "B12",
+        "C11",
+        "C12"
+      ],
+      "eligible_arms_by_case": {
+        "L11": [
+          "baseline",
+          "personal"
+        ],
+        "L12": [
+          "baseline",
+          "personal"
+        ],
+        "R11": [
+          "baseline",
+          "personal"
+        ],
+        "R12": [
+          "baseline",
+          "personal"
+        ],
+        "A11": [
+          "baseline",
+          "personal"
+        ],
+        "A12": [
+          "baseline",
+          "personal"
+        ],
+        "E11": [
+          "baseline",
+          "personal"
+        ],
+        "E12": [
+          "baseline",
+          "personal"
+        ],
+        "T11": [
+          "baseline",
+          "personal"
+        ],
+        "T12": [
+          "baseline",
+          "personal"
+        ],
+        "B11": [
+          "baseline",
+          "personal"
+        ],
+        "B12": [
+          "baseline",
+          "personal"
+        ],
+        "C11": [
+          "baseline",
+          "personal"
+        ],
+        "C12": [
+          "baseline",
+          "personal"
+        ]
+      }
+    }
+  },
+  "na_comparisons": "An arm absent from a case's preregistered list is outside the native language/task intersection.",
+  "sealed_comparisons": {
+    "en-prose/baseline": {
+      "eligible_cases": 14,
+      "paired_cases": 0,
+      "win_tie_loss_ballots": [
+        0,
+        0,
+        0
+      ],
+      "mean_minus_half": null,
+      "ci95": null,
+      "p": null,
+      "holm_p": null,
+      "superior": null
+    },
+    "en-prose/humanizer": {
+      "eligible_cases": 14,
+      "paired_cases": 0,
+      "win_tie_loss_ballots": [
+        0,
+        0,
+        0
+      ],
+      "mean_minus_half": null,
+      "ci95": null,
+      "p": null,
+      "holm_p": null,
+      "superior": null
+    },
+    "ko-general/baseline": {
+      "eligible_cases": 22,
+      "paired_cases": 0,
+      "win_tie_loss_ballots": [
+        0,
+        0,
+        0
+      ],
+      "mean_minus_half": null,
+      "ci95": null,
+      "p": null,
+      "holm_p": null,
+      "superior": null
+    },
+    "ko-general/korean": {
+      "eligible_cases": 22,
+      "paired_cases": 0,
+      "win_tie_loss_ballots": [
+        0,
+        0,
+        0
+      ],
+      "mean_minus_half": null,
+      "ci95": null,
+      "p": null,
+      "holm_p": null,
+      "superior": null
+    },
+    "ko-specialized/baseline": {
+      "eligible_cases": 10,
+      "paired_cases": 0,
+      "win_tie_loss_ballots": [
+        0,
+        0,
+        0
+      ],
+      "mean_minus_half": null,
+      "ci95": null,
+      "p": null,
+      "holm_p": null,
+      "superior": null
+    },
+    "ko-structural/baseline": {
+      "eligible_cases": 5,
+      "paired_cases": 0,
+      "win_tie_loss_ballots": [
+        0,
+        0,
+        0
+      ],
+      "mean_minus_half": null,
+      "ci95": null,
+      "p": null,
+      "holm_p": null,
+      "superior": null
+    },
+    "ko-structural/deep": {
+      "eligible_cases": 5,
+      "paired_cases": 0,
+      "win_tie_loss_ballots": [
+        0,
+        0,
+        0
+      ],
+      "mean_minus_half": null,
+      "ci95": null,
+      "p": null,
+      "holm_p": null,
+      "superior": null
+    },
+    "ko-technical/baseline": {
+      "eligible_cases": 5,
+      "paired_cases": 0,
+      "win_tie_loss_ballots": [
+        0,
+        0,
+        0
+      ],
+      "mean_minus_half": null,
+      "ci95": null,
+      "p": null,
+      "holm_p": null,
+      "superior": null
+    },
+    "mixed/baseline": {
+      "eligible_cases": 14,
+      "paired_cases": 0,
+      "win_tie_loss_ballots": [
+        0,
+        0,
+        0
+      ],
+      "mean_minus_half": null,
+      "ci95": null,
+      "p": null,
+      "holm_p": null,
+      "superior": null
+    }
+  },
+  "sealed_metrics": {
+    "en-prose/baseline": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "ko-general/baseline": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "ko-specialized/baseline": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "ko-structural/baseline": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "ko-technical/baseline": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "mixed/baseline": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "ko-structural/deep": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "en-prose/humanizer": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "ko-general/korean": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "en-prose/personal": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "ko-general/personal": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "ko-specialized/personal": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "ko-structural/personal": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "ko-technical/personal": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    },
+    "mixed/personal": {
+      "axes": {
+        "meaning": null,
+        "facts": null,
+        "naturalness": null,
+        "genre": null,
+        "voice": null,
+        "restraint": null,
+        "instructions": null
+      },
+      "overcorrection": {
+        "edit": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_change": {
+          "n": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "instructions": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_outputs": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "fatal_cases": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "exact_controls": {
+        "n": 0,
+        "denominator": 0,
+        "rate": null
+      }
+    }
+  },
+  "agreement": {
+    "preference": {
+      "n": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "fatal": {
+      "n": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "linear_weighted_kappa": {
+      "meaning": {
+        "n": 0,
+        "kappa": null
+      },
+      "facts": {
+        "n": 0,
+        "kappa": null
+      },
+      "naturalness": {
+        "n": 0,
+        "kappa": null
+      },
+      "genre": {
+        "n": 0,
+        "kappa": null
+      },
+      "voice": {
+        "n": 0,
+        "kappa": null
+      },
+      "restraint": {
+        "n": 0,
+        "kappa": null
+      },
+      "instructions": {
+        "n": 0,
+        "kappa": null
+      }
+    }
+  },
+  "calibration_cutoffs": {
+    "naturalness": null,
+    "genre": null,
+    "restraint": null
+  },
+  "human_edit_overcorrection_limit": null,
+  "costs_by_split_slice_mode_arm": {
+    "calibration/ko-specialized/conservative/baseline": {
+      "responses": 3,
+      "metrics": {
+        "latency_ms": {
+          "measured": 0,
+          "na_reasons": {
+            "Host dispatch and shell file operations include queue time; per-inference latency was not exposed.": 3
+          },
+          "median": null,
+          "p95": null
+        },
+        "input_tokens": {
+          "measured": 0,
+          "na_reasons": {
+            "Provider did not expose per-call counters in this hosted session.": 3
+          },
+          "median": null,
+          "p95": null
+        },
+        "output_tokens": {
+          "measured": 0,
+          "na_reasons": {
+            "Provider did not expose per-call counters in this hosted session.": 3
+          },
+          "median": null,
+          "p95": null
+        },
+        "reference_tokens": {
+          "measured": 3,
+          "na_reasons": {},
+          "median": 0,
+          "p95": 0.0
+        },
+        "extra_calls": {
+          "measured": 0,
+          "na_reasons": {
+            "Provider did not expose per-call counters in this hosted session.": 3
+          },
+          "median": null,
+          "p95": null
+        }
+      },
+      "reference_loads": {},
+      "tokens_per_reference": {}
+    },
+    "calibration/ko-specialized/conservative/personal": {
+      "responses": 3,
+      "metrics": {
+        "latency_ms": {
+          "measured": 0,
+          "na_reasons": {
+            "Host dispatch and shell file operations include queue time; per-inference latency was not exposed.": 3
+          },
+          "median": null,
+          "p95": null
+        },
+        "input_tokens": {
+          "measured": 0,
+          "na_reasons": {
+            "Provider did not expose per-call counters in this hosted session.": 3
+          },
+          "median": null,
+          "p95": null
+        },
+        "output_tokens": {
+          "measured": 0,
+          "na_reasons": {
+            "Provider did not expose per-call counters in this hosted session.": 3
+          },
+          "median": null,
+          "p95": null
+        },
+        "reference_tokens": {
+          "measured": 0,
+          "na_reasons": {
+            "Provider tokenizer and per-file accounting were not exposed.": 3
+          },
+          "median": null,
+          "p95": null
+        },
+        "extra_calls": {
+          "measured": 0,
+          "na_reasons": {
+            "Provider did not expose per-call counters in this hosted session.": 3
+          },
+          "median": null,
+          "p95": null
+        }
+      },
+      "reference_loads": {
+        "SKILL.md": 3,
+        "references/common-patterns.md": 3,
+        "references/korean-patterns.md": 3,
+        "references/validation.md": 3
+      },
+      "tokens_per_reference": {
+        "SKILL.md": {
+          "measured": 0,
+          "explained_na": 3,
+          "median": null,
+          "p95": null
+        },
+        "references/common-patterns.md": {
+          "measured": 0,
+          "explained_na": 3,
+          "median": null,
+          "p95": null
+        },
+        "references/korean-patterns.md": {
+          "measured": 0,
+          "explained_na": 3,
+          "median": null,
+          "p95": null
+        },
+        "references/validation.md": {
+          "measured": 0,
+          "explained_na": 3,
+          "median": null,
+          "p95": null
+        }
+      }
+    }
+  },
+  "cost_limit_checks": {
+    "en-prose/conservative/latency_ms": null,
+    "en-prose/conservative/input_tokens": null,
+    "en-prose/conservative/output_tokens": null,
+    "en-prose/standard/latency_ms": null,
+    "en-prose/standard/input_tokens": null,
+    "en-prose/standard/output_tokens": null,
+    "ko-general/standard/latency_ms": null,
+    "ko-general/standard/input_tokens": null,
+    "ko-general/standard/output_tokens": null,
+    "ko-specialized/conservative/latency_ms": null,
+    "ko-specialized/conservative/input_tokens": null,
+    "ko-specialized/conservative/output_tokens": null,
+    "ko-structural/structural/latency_ms": null,
+    "ko-structural/structural/input_tokens": null,
+    "ko-structural/structural/output_tokens": null,
+    "ko-technical/conservative/latency_ms": null,
+    "ko-technical/conservative/input_tokens": null,
+    "ko-technical/conservative/output_tokens": null,
+    "mixed/conservative/latency_ms": null,
+    "mixed/conservative/input_tokens": null,
+    "mixed/conservative/output_tokens": null,
+    "mixed/standard/latency_ms": null,
+    "mixed/standard/input_tokens": null,
+    "mixed/standard/output_tokens": null,
+    "mixed/structural/latency_ms": null,
+    "mixed/structural/input_tokens": null,
+    "mixed/structural/output_tokens": null
+  },
+  "unexplained_usage": [],
+  "na_reasons": {
+    "model": "Family reported by hosted agent. Immutable snapshot and provider model fingerprint unavailable.",
+    "settings": "Sampling controls, precise context limit, hidden system instructions and model effort are not exposed to the hosted subagent runner.",
+    "personal_commit": "Working-tree implementation. The hashes identify the exact files measured by the static checker.",
+    "order": "Only the L02 calibration block order has been registered. The full sealed run order will be set before opening holdouts.",
+    "calibration": "L02 produced three baseline and three Personal outputs. Thirteen other calibration slots, independent ratings, and approved human-edit comparisons remain outstanding.",
+    "holdout": "Sealed generation deferred until provenance, calibration, and manifest freeze.",
+    "ratings": "No independent human panel, consented style samples or approved human-edit comparison.",
+    "controls": "No independent pair of preapprovals documented for unchanged controls.",
+    "usage": "Per-inference latency, input/output token counts and per-reference token accounting were unavailable in the hosted sessions. Each output records its available fields and NA reasons.",
+    "platforms": "No complete native discovery, invocation, preservation, and identity evidence for a supported host."
+  },
+  "errors": [],
+  "missing": [
+    "L02/baseline/1: two independent pair ballots required",
+    "L02/baseline/1: two independent score ballots required",
+    "L02/baseline/2: two independent pair ballots required",
+    "L02/baseline/2: two independent score ballots required",
+    "L02/baseline/3: two independent pair ballots required",
+    "L02/baseline/3: two independent score ballots required",
+    "L02/personal/1: two independent score ballots required",
+    "L02/personal/2: two independent score ballots required",
+    "L02/personal/3: two independent score ballots required",
+    "formal manifest not frozen after calibration",
+    "missing outputs 1148/1154; by arm {'baseline': 249, 'deep': 15, 'humanizer': 63, 'korean': 78, 'personal': 743}",
+    "no_change controls without source/rights/two approvals: A01, A08, B01, B08, B11, C01, C08, E01, E08, L01, L08, R01, R08, T01, T08, T11"
+  ]
+}

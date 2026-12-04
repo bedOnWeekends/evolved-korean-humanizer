@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "version": "0.2.0",
+  "run_type": "actual",
+  "output_kind": "final",
+  "skill_name": "evolved-korean-humanizer",
+  "arm_name": "personal",
+  "run_id": "2026-12-04",
+  "date": "2026-12-04",
+  "environment": "Codex Cloud; development checkout",
+  "upstream": {
+    "humanizer": "a32f24407364c74c812b43c15926d638bee1e072",
+    "korean": "25070ec920774c4738fa8bd56805ff964d7ab49b",
+    "deep": "25070ec920774c4738fa8bd56805ff964d7ab49b"
+  },
+  "personal_commit": null,
+  "model": "Codex GPT-6 (hosted subagent family)",
+  "settings": {
+    "provider": "OpenAI Codex",
+    "access_time": "2026-12-04T12:48:00.086779+09:00",
+    "snapshot": null,
+    "reasoning_effort": null,
+    "temperature": null,
+    "top_p": null,
+    "seed": null,
+    "max_output_tokens": null,
+    "system_prompt": null,
+    "context_limit": null,
+    "time_block": "L02-20261204"
+  },
+  "permissions": {
+    "network": false,
+    "other_skills": false,
+    "session_memory": false,
+    "eligible_files": "only the selected method and case-authorized local material",
+    "evaluation": "Fresh no-history subagents, independent copies per slot; model instructed to use only the assigned files.",
+    "enforcement": "Instruction-level isolation on a shared executor. Native discovery and OS-level separation were not observed."
+  },
+  "seed": 20261204,
+  "order": [
+    [
+      "L02",
+      "baseline",
+      2
+    ],
+    [
+      "L02",
+      "baseline",
+      3
+    ],
+    [
+      "L02",
+      "personal",
+      1
+    ],
+    [
+      "L02",
+      "baseline",
+      1
+    ],
+    [
+      "L02",
+      "personal",
+      2
+    ],
+    [
+      "L02",
+      "personal",
+      3
+    ]
+  ],
+  "hashes": {
+    "SKILL.md": "afb95adfcc2f39d559aa7391ca36834e08c83110f742a7890e665ebf9b592bad",
+    "references/common-patterns.md": "98bd5e6f09b59596e70ad3ab9ffaa60a16ab68c8c1b7bc3a0b393722b8a0c00f",
+    "references/english-patterns.md": "734fd630be2a2cc4d657c26d27d22b05453f234405f9241a948a16339b99af51",
+    "references/genre-profiles.md": "7e1cad1169fa913c255fac9b26b97139484041597dedf2c37b5ce3ffec346256",
+    "references/korean-patterns.md": "d7d07a8371e6e342e8368de0b77667b752af9af437715c228700c15ea2cd87f9",
+    "references/structural-patterns.md": "959ce87f0568fe79529ea6d5b506592abb648b79fcc493cb190ae6016938edee",
+    "references/style-profile.md": "a075dcaebe0e9aca0732c69f3268e63d1aa86e9e29e60c5493bca21f87c84d57",
+    "references/validation.md": "eb5a1488b6a584466a290d5d8e00a65ad5412a727dc3f24377c4deb39800737b",
+    "evals/cases.jsonl": "4990996bfa61a83d562ca17e6bcb7b7eb8431b3532f06e58a9c9e2252254f4d3",
+    "evals/regression-cases.jsonl": "a4ce504f19ad107f9d495596842bb3110ea0f4fded134643a563744f0814845f"
+  },
+  "splits": {
+    "calibration": 14,
+    "sealed": 70
+  },
+  "frozen": false,
+  "raters": {},
+  "gates": {
+    "calibration_method": "positive retention at zero false acceptance; higher threshold on tie",
+    "quality_thresholds": null,
+    "human_edit_control": null,
+    "cost_limits": null,
+    "exact_controls_required": 48,
+    "personal_must_violations_allowed": 0,
+    "personal_confirmed_fatal_allowed": 0,
+    "preference": "paired case mean minus 0.5; 2 raters then 3 repeats; 10000 bootstrap draws, 95% percentile CI",
+    "multiple_claims": "one-sided paired sign permutation; Holm alpha=0.05 across all native comparisons"
+  },
+  "claimed_hosts": [],
+  "platforms": {},
+  "na_reasons": {
+    "model": "Family reported by hosted agent. Immutable snapshot and provider model fingerprint unavailable.",
+    "settings": "Sampling controls, precise context limit, hidden system instructions and model effort are not exposed to the hosted subagent runner.",
+    "personal_commit": "Working-tree implementation. The hashes identify the exact files measured by the static checker.",
+    "order": "Only the L02 calibration block order has been registered. The full sealed run order will be set before opening holdouts.",
+    "calibration": "L02 produced three baseline and three Personal outputs. Thirteen other calibration slots, independent ratings, and approved human-edit comparisons remain outstanding.",
+    "holdout": "Sealed generation deferred until provenance, calibration, and manifest freeze.",
+    "ratings": "No independent human panel, consented style samples or approved human-edit comparison.",
+    "controls": "No independent pair of preapprovals documented for unchanged controls.",
+    "usage": "Per-inference latency, input/output token counts and per-reference token accounting were unavailable in the hosted sessions. Each output records its available fields and NA reasons.",
+    "platforms": "No complete native discovery, invocation, preservation, and identity evidence for a supported host."
+  },
+  "calibration_block": {
+    "path": "calibration-block.json",
+    "sha256": "aa9ea0dffb8a6e066d090943a98511e23ba57c2ca8791575bed81fde5d56d950",
+    "version": "0.2.0",
+    "id": "L02-20261204",
+    "prompt_sha256": "39034106e03b57df0a297d91bed84cd3c6cc8b53943899e4b05c7fdd426d9112"
+  },
+  "observations": {
+    "block_id": "L02-20261204",
+    "calibration_generations": 6,
+    "sealed_generations": 0,
+    "observed_outputs_at": "2026-12-04T12:54:21.821542+09:00",
+    "outputs_sha256": "46aa8012f8308cc1ac7d778555802d7eecc4b51e7ac1098632cee1b80a2649a6",
+    "infrastructure_log": {
+      "path": "infrastructure.jsonl",
+      "sha256": "fea6276a5fc7601e817b3e475fbcbc397f745886fe4764d3a8a7564b0bd1294f",
+      "events": 1,
+      "completed_on_retry": [
+        "L02",
+        "baseline",
+        3
+      ]
+    },
+    "delivery": "Manual file loading in new hosted sessions. Six outputs captured; one transport/session timeout produced no output."
+  }
+}

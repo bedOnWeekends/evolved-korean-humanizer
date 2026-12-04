@@ -1,0 +1,1 @@
+{"case_id": "L02", "arm": "baseline", "repeat": 3, "attempt": 1, "status": "infra_error", "observed_at": "2026-12-04T03:53:26.617315+00:00", "response_received": false, "reason": "No model response artifact or final message after five minutes. Session interrupted before retry in a new directory. No candidate discarded."}

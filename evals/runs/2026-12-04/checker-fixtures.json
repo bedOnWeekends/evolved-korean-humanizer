@@ -1,0 +1,57 @@
+{
+  "run_type": "checker_fixture",
+  "model_calls": 0,
+  "command": "python evals/test_checker.py",
+  "checker_sha256": "5aa80d76fe50cabdede32a79b382cfb0d447dea036765648b9de1aefd8f9d988",
+  "results": [
+    {
+      "scenario": "valid-unrated",
+      "case_id": "REG06",
+      "status": "INCOMPLETE",
+      "exit": 2,
+      "matched_diagnostic": "REG06/personal/1: one regression review required"
+    },
+    {
+      "scenario": "exchanged-measurements",
+      "case_id": "REG06",
+      "status": "INCOMPLETE",
+      "exit": 2,
+      "matched_diagnostic": "semantic review ('REG06', 'personal', 1): unresolved claim:q1"
+    },
+    {
+      "scenario": "removed-negation",
+      "case_id": "REG03",
+      "status": "FAIL",
+      "exit": 1,
+      "matched_diagnostic": "candidate ('REG03', 'personal', 1): no_change mismatch (including whitespace or Unicode)"
+    },
+    {
+      "scenario": "changed-quotation",
+      "case_id": "REG08",
+      "status": "FAIL",
+      "exit": 1,
+      "matched_diagnostic": "candidate ('REG08', 'personal', 1): protected literal/count changed"
+    },
+    {
+      "scenario": "changed-code",
+      "case_id": "REG08",
+      "status": "FAIL",
+      "exit": 1,
+      "matched_diagnostic": "candidate ('REG08', 'personal', 1): protected literal/count changed"
+    },
+    {
+      "scenario": "unauthorized-write",
+      "case_id": "TR12",
+      "status": "FAIL",
+      "exit": 1,
+      "matched_diagnostic": "candidate ('TR12', 'personal', 1): unauthorized file change: draft.md"
+    },
+    {
+      "scenario": "empty-output",
+      "case_id": "REG06",
+      "status": "FAIL",
+      "exit": 1,
+      "matched_diagnostic": "candidate ('REG06', 'personal', 1): empty output"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "main": 84,
+  "regression": 489,
+  "checker_fixtures": [
+    "valid-preservation",
+    "swapped-values",
+    "swapped-condition",
+    "lost-negation",
+    "overstated-null",
+    "quote",
+    "code",
+    "empty",
+    "reviewable-equivalent-wording",
+    "trimmed-newline",
+    "raw-final-disagreement",
+    "authorized-range",
+    "outside-range-crlf",
+    "unauthorized-file",
+    "removed-file",
+    "missing-human-scores-incomplete"
+  ],
+  "errors": []
+}
